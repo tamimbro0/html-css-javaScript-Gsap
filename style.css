@@ -1,0 +1,225 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Varela+Round&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color:rgb(209, 69, 38) ;
+}
+
+
+
+
+
+
+
+
+nav{
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0vw 10vw;
+    width: 100%;
+    height: 10vh;
+    font-family: "Roboto", sans-serif;
+    z-index: 99;
+}
+nav a, i{
+    font-size: 25px;
+    text-decoration: none;
+    color: #fff;
+
+}
+nav i{
+    font-size: 18px;
+}
+.cont-nav{
+    display: flex;
+    gap: 3vw;
+
+}
+nav i{
+    font-size: 1.5vw;
+}
+.one{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(120deg, rgb(217, 174, 19), rgb(255, 98, 0));
+}
+.one h1{
+    font-size: 27vw;
+    font-family: "Boldonse", system-ui;
+    color: #fff;
+}
+#fanta{
+    position: absolute;
+    width: 40%;
+    z-index: 2;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+}
+#orange-cut{
+    position: absolute;
+    top: 10%;
+    left: 32%;
+    width: 18%;
+    z-index: 1;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+
+}
+#orange{
+    position: absolute;
+    width: 18%;
+    z-index: 3;
+    top: 53%;
+    right: 34%;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+
+
+}
+#leaf{
+    top: 10%;
+    left: 0%;
+    transform: rotate(70deg);
+    position: absolute;
+    width: 15%;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+
+}
+#green-leaf-2{
+    top: 70%;
+    left: 80%;
+    transform: rotate(5deg);
+    position: absolute;
+    width: 15%;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+
+}
+#leaf-3{
+    width: 15%;
+    position: absolute;
+    width: 15%;
+    top: 10%;
+    right: 0%;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+
+}
+.two{
+    width: 100%;
+    height: 100vh; 
+    display: flex;
+    background-color: rgb(98, 67, 27);
+}
+
+.left-two, .right-two {
+    display: flex;
+    align-items: flex-start; 
+    justify-content: center;
+    flex-direction: column;
+    gap: 7vh;
+    width: 50%;
+    height: 100%;
+    padding-left: 5%; 
+}
+
+.left-two svg{
+    width: 70%;
+    transform: rotateX(0deg);
+}
+
+.right-two h1{
+    color: #fff;
+    font-size: 3vw;
+    font-family:"Boldonse", system-ui; 
+}
+
+.right-two p{
+    font-size: 1vw;
+    color: #fff;
+    width: 70%;
+}
+
+
+
+.three{
+    /* position: relative; */
+    width: 100%;
+    height: 100vh; 
+    background-color: rgb(233, 144, 85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+    flex-wrap: wrap;
+    padding: 2vw;
+    box-sizing: border-box;
+
+}
+
+.card{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2vh;
+    width: 25vw;
+    max-width: 300px;
+    height: 70vh;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px rgba(0,0,0,0.2);
+}
+ 
+.card:nth-child(1){
+    background-color: #65FF6A;
+}
+.card:nth-child(2){
+    background-color: rgb(215, 72, 20);
+}
+.card:nth-child(3){
+    background-color: rgb(255, 92, 77);
+}
+.card h1{
+    margin-top: 45vh;
+    font-size: 2vw;
+
+}
+.card button{
+    font-size: 1vw;
+    border-radius: 50px;
+    border: none;
+    font-family: "Boldonse", system-ui;
+    color: #fff;
+    background-color: rgb(255, 166, 0);
+    padding: 1vw 2vw;
+}
+
+#sprite,
+#cocacola {
+    top: -7%;
+    width: 100%;
+    position: absolute;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+}
+
+#lemon1,
+#lemon3 {
+    top: -25%;
+    position: absolute;
+    width: 20vw;
+    left: 8%;
+    transition: all cubic-bezier(0.175, 0.885, 0.32, 1.275)0.5s;
+}
